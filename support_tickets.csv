@@ -1,0 +1,4 @@
+ticket_id,client_name,issue,date
+001,ACME Corp,Member data not updating in portal,2024-12-20
+002,TechStart Inc,New member additions not showing,2024-12-22
+003,Global Solutions,SSO login failing for updated users,2024-12-23
